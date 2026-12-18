@@ -3,7 +3,7 @@
 <map>
     <title>WhatsApp</title>
     <topicref href="c_introduction.dita"/>
-    <topicref href="t_installation.dita" product="product1"/>
-    <topicref href="t_installation_for_ios.dita" product="product2"/>
+    <topicref href="t_installation.dita" props="prop1"/>
+    <topicref href="t_installation_for_ios.dita" props="prop2"/>
     <topicref href="t_account_creation.dita"/>
 </map>

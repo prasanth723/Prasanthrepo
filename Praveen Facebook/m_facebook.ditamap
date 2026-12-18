@@ -3,8 +3,8 @@
 <map>
     <title>Facebook</title>
     <topicref href="c_introduction.dita"/>
-    <topicref href="t_installation.dita" product="product1"/>
-    <topicref href="t_installation_for_ios.dita" product="product2"/>
+    <topicref href="t_installation.dita" audience="expert"/>
+    <topicref href="t_installation_for_ios.dita" audience="novice"/>
     <topicref href="t_account_creation.dita"/>
     <topicref href="r_security.dita"/>
 </map>
