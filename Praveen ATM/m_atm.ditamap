@@ -3,6 +3,7 @@
 <map>
     <title>ATM</title>
     <topicref href="c_introduction.dita"/>
-    <topicref href="t_cash_withdrawal.dita"/>
+    <topicref href="t_cash_withdrawal.dita" product="product1"/>
+    <topicref href="t_cash_withdrawal_cardless.dita" product="product2"/>
     <topicref href="t_balance_enquiry.dita"/>
 </map>
