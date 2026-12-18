@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="t_installation">
+    <title>Installation</title>
+    <shortdesc>The topic describes information about WhatsApp installation.</shortdesc>
+    <taskbody>
+        <steps id="steps_ddh_fxn_llc">
+            <step>
+                <cmd>Open Google Play Store.</cmd>
+            </step>
+            <step>
+                <cmd>Tap the search bar and type WhatsApp.</cmd>
+            </step>
+            <step>
+                <cmd>Select <b>Whatsapp Messenger</b>.</cmd>
+            </step>
+            <step
+                conref="../facebook/reuse/set_command.dita#ReusableComponent_ism_xcx_4lc/step_tsm_xcx_4lc">
+                <cmd/>
+            </step>
+            <step
+                conref="../atm/reuse/para_command.dita#ReusableComponent_dfj_h2x_4lc/step_vfj_h2x_4lc">
+                <cmd/>
+            </step>
+            <step>
+                <cmd>Enter a file path :
+                    <filepath>C:\Users\user\Desktop\Source\whatsapp</filepath>.</cmd>
+            </step>
+            <step>
+                <cmd>Enter a code</cmd>
+                <info>
+                    <codeblock id="codeblock_osl_zp2_4lc">const nums = [1, 2, 3, 4, 5, 6];
+const evens = nums.filter(n => n % 2 === 0);
+</codeblock>
+                </info>
+            </step>
+            <step>
+                <cmd>Tap <b>Install</b>.</cmd>
+                <info>
+                    <note id="note_q4y_cvf_mlc" type="note">Below are the points to follow to
+                        install whatsApp on laptop . </note>
+                    <ol id="ol_p21_hvf_mlc">
+                        <li>Visit the official download page and go to WhatsApp download page.</li>
+                        <li>Download the installer.</li>
+                        <li>Run the installation file.</li>
+                        <li>Launch WhatsApp.</li>
+                        <li>Open Linked Devices on your phone.</li>
+                        <li>Scan the QR code.</li>
+                    </ol>
+                </info>
+            </step>
+        </steps>
+    </taskbody>
+</task>

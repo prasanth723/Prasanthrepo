@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="t_account_creation">
+    <title>Account Creation</title>
+    <shortdesc>This topic describes information about WhatsApp account creation.</shortdesc>
+    <taskbody>
+        <steps id="steps_orn_nb4_llc">
+            <step>
+                <cmd>Open WhatsApp.</cmd>
+            </step>
+            <step>
+                <cmd>Review terms of services and tap <b>Agree and Continue</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Select country from dropdown list.</cmd>
+            </step>
+            <step>
+                <cmd>Type mobile number and tap <b>Next</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Type 6-digit verification code sent to the mobile number through SMS or tap
+                        <b>Call me</b> or <b>Voice cal</b>l from the pop-up menu to request a
+                    verification phone call.</cmd>
+            </step>
+            <step>
+                <cmd>Type the profile name and optionally add a profile picture from gallery or
+                    camera.</cmd>
+            </step>
+            <step>
+                <cmd>Tap <b>Finish</b>.</cmd>
+                <info>
+                    <table frame="all" id="table_i2f_svf_mlc">
+                        <tgroup cols="2">
+                            <colspec colnum="1" colname="c1" colwidth="1*"/>
+                            <colspec colnum="2" colname="c2" colwidth="1*"/>
+                            <thead>
+                                <row>
+                                    <entry>Do's</entry>
+                                    <entry>Don'ts</entry>
+                                </row>
+                            </thead>
+                            <tbody>
+                                <row>
+                                    <entry>Use an active phone number.</entry>
+                                    <entry>Don't use  an inactive, unverified, or purely email-only
+                                        number.</entry>
+                                </row>
+                                <row>
+                                    <entry>Keep the registered SIM active.</entry>
+                                    <entry>Don't share your 6-digit verification code.</entry>
+                                </row>
+                                <row>
+                                    <entry>Meet the minimum age requirement.</entry>
+                                    <entry>Don't Create an account if under the minimum age.</entry>
+                                </row>
+                            </tbody>
+                        </tgroup>
+                    </table>
+                    <note id="note_kdv_zwf_mlc">Here are some unknown facts about WhatsApp.</note>
+                    <ul id="ul_uxm_pwf_mlc">
+                        <li> The name WhatsApp is a play on the casual greeting What's up?.</li>
+                        <li>Former Yahoo! employees Brian Acton and Jan Koum launched the app in
+                            2009.</li>
+                        <li>The platform serves more than 3 billion monthly active users across over
+                            180 countries, with daily active users exceeding 2 billion.</li>
+                        <li>In its early years, the company spent nothing on user acquisition or
+                            advertising, investing entirely in product development instead.</li>
+                    </ul>
+                </info>
+            </step>
+        </steps>
+    </taskbody>
+</task>
