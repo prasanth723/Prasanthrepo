@@ -62,9 +62,8 @@
             <step conref="reuse/set_command.dita#ReusableComponent_ism_xcx_4lc/step_tsm_xcx_4lc">
                 <cmd/>
             </step>
-            <step
-                conref="../atm/reuse/para_command.dita#ReusableComponent_dfj_h2x_4lc/step_vfj_h2x_4lc">
-                <cmd/>
+            <step>
+                <cmd>Enter a <parmname>set</parmname> parameter.</cmd>
             </step>
             <step>
                 <cmd>Copy the file in the source folder:<filepath>
