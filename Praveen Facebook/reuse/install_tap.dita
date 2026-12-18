@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Description:install -->
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="ReusableComponent_gtd_cbx_4lc">
+    <title/>
+    <taskbody>
+        <steps>
+            <step>
+                <cmd><ph id="ph_jtd_cbx_4lc">Tap <b>Install</b>.</ph></cmd>
+            </step>
+        </steps>
+    </taskbody>
+</task>

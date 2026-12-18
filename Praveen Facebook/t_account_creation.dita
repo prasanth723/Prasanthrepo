@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="t_account_creation">
+    <title>Account Creation</title>
+    <shortdesc>This topic dewscribes information about Facebook account creation.</shortdesc>
+    <taskbody>
+        <steps id="steps_wnm_2f4_llc">
+            <step conref="reuse/facebookopening.dita#ReusableComponent_ayv_5ks_4lc/step_eyv_5ks_4lc">
+                <cmd/>
+            </step>
+            <step>
+                <cmd>Tap <b>Create New Account</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Type first name, surname and tap <b>Next</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Type mobile number or tap<b> sign up with email address</b> to type email, and
+                    tap <b>Next</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Type password and tap <b>Next</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Select date of birth and tap <b>Next</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Select gender and tap <b>Next</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Tap <b>Sign up</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Type confirmation code sent to mobile number or tap <b>verification link</b>
+                    sent to email to activate profile.</cmd>
+            </step>
+            <step>
+                <cmd>Add profile picture and other basic details.</cmd>
+            </step>
+            <step>
+                <cmd>Tap <b>Finish</b>.</cmd>
+                <info>
+                    <note id="note_zht_stf_mlc" type="fastpath">Below are the steps to follow in
+                        short.</note>
+                </info>
+                <info>
+                    <ol id="ol_lgt_vtf_mlc">
+                        <li>Enter name.</li>
+                        <li>Add contact information.</li>
+                        <li>Create passwaord.</li>
+                        <li>Enter details.</li>
+                        <li>Verify your account.</li>
+                        <li>Set up your profile.</li>
+                    </ol>
+                </info>
+            </step>
+        </steps>
+    </taskbody>
+</task>

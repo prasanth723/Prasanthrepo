@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Description:opening of facebook-->
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="ReusableComponent_ayv_5ks_4lc">
+    <title/>
+    <taskbody>
+        <steps>
+            <step id="step_eyv_5ks_4lc">
+                <cmd>Open Facebook.</cmd>
+            </step>
+        </steps>
+    </taskbody>
+</task>

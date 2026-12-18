@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="t_installation">
+    <title>Installation</title>
+    <shortdesc>This topic describes information about Facebook installation.</shortdesc>
+    <taskbody>
+        <steps id="steps_ptg_q24_llc">
+            <step>
+                <cmd>Open Google Play Store.</cmd>
+                <info>
+                    <table frame="all" id="table_pph_5qf_mlc">
+                        <tgroup cols="2">
+                            <colspec colnum="1" colname="c1" colwidth="1*"/>
+                            <colspec colnum="2" colname="c2" colwidth="1*"/>
+                            <thead>
+                                <row>
+                                    <entry>Do's</entry>
+                                    <entry>Dont's</entry>
+                                </row>
+                            </thead>
+                            <tbody>
+                                <row>
+                                    <entry>Download from official applicatio stores.</entry>
+                                    <entry>Don't download APK files from unknown third-party
+                                        websites.</entry>
+                                </row>
+                                <row>
+                                    <entry>Check your available storage space.</entry>
+                                    <entry>Don't install the full application on older or
+                                        low-storage devices.</entry>
+                                </row>
+                                <row>
+                                    <entry>Turn on Two-Factor Authentication.</entry>
+                                    <entry>Don't save your login details.</entry>
+                                </row>
+                            </tbody>
+                        </tgroup>
+                    </table>
+                </info>
+            </step>
+            <step>
+                <cmd>Tap the search bar and type Facebook.</cmd>
+            </step>
+            <step>
+                <cmd>Select <b>Facebook</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Tap <b>Install</b>.</cmd>
+                <info>
+                    <note id="note_cjf_ftf_mlc" type="caution">Below are the points to be cautious
+                        about. </note>
+                    <ul id="ul_xvj_2tf_mlc">
+                        <li> Use a stable Wi-Fi or mobile data connection to prevent interrupted
+                            downloads. </li>
+                        <li>Ensure your device has enough free storage space to download the app and
+                            save cached data.</li>
+                        <li>Grant necessary permissions—such as access to your camera, photos, and
+                            contacts—during initial setup to use all features.</li>
+                    </ul>
+                </info>
+            </step>
+            <step conref="reuse/set_command.dita#ReusableComponent_ism_xcx_4lc/step_tsm_xcx_4lc">
+                <cmd/>
+            </step>
+            <step
+                conref="../atm/reuse/para_command.dita#ReusableComponent_dfj_h2x_4lc/step_vfj_h2x_4lc">
+                <cmd/>
+            </step>
+            <step>
+                <cmd>Copy the file in the source folder:<filepath>
+                        C:\Users\user\Desktop\Source\facebook</filepath>.</cmd>
+            </step>
+            <step>
+                <cmd>Enter the following code</cmd>
+                <info>
+                    <codeblock id="codeblock_cbs_tl2_4lc">n = int(input("Enter a number: "))
+print("Even" if n % 2 == 0 else "Odd")</codeblock>
+                </info>
+            </step>
+            <step>
+                <cmd><image
+                        conref="reuse/facebook_image.dita#ReusableComponent_fvt_kbx_4lc/image_spp_tk2_4lc"
+                        id="image_ipz_qbx_4lc" scale="10"/></cmd>
+            </step>
+        </steps>
+    </taskbody>
+</task>
