@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="t_cash_withdrawal">
+    <title>Cash Withdrawal</title>
+    <shortdesc>The topic describes information about ATM cash withdrawal.</shortdesc>
+    <taskbody>
+        <steps id="steps_twz_5m4_llc">
+            <step conref="reuse/insertcard_step.dita#ReusableComponent_ajx_hbs_4lc/step_fjx_hbs_4lc">
+                <cmd/>
+            </step>
+            <step>
+                <cmd>Select <ph
+                        conref="reuse/language_step.dita#ReusableComponent_hpn_gds_4lc/ph_lpn_gds_4lc"
+                    />.</cmd>
+            </step>
+            <step>
+                <cmd>Select <b>Cash Withdrawal</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Select <ph
+                        conref="reuse/accounttype_step.dita#ReusableComponent_prh_5ds_4lc/ph_rrh_5ds_4lc"
+                    />.</cmd>
+            </step>
+            <step>
+                <cmd>Enter PIN.</cmd>
+            </step>
+            <step>
+                <cmd>Enter amount.</cmd>
+            </step>
+            <step
+                conref="../facebook/reuse/set_command.dita#ReusableComponent_ism_xcx_4lc/step_tsm_xcx_4lc">
+                <cmd/>
+            </step>
+            <step conref="reuse/para_command.dita#ReusableComponent_dfj_h2x_4lc/step_vfj_h2x_4lc">
+                <cmd/>
+            </step>
+            <step>
+                <cmd>Enter a file path :
+                    <filepath>C:\Users\user\Desktop\Source\atm</filepath>.</cmd>
+            </step>
+            <step>
+                <cmd>Enter the following code</cmd>
+                <info>
+                    <codeblock id="codeblock_pvg_4q2_4lc">a, b = 10, 20
+a, b = b, a
+</codeblock>
+                </info>
+            </step>
+            <step>
+                <cmd>Collect cash and card.</cmd>
+                <info>
+                    <table frame="all" id="table_ckp_txf_mlc">
+                        <tgroup cols="2">
+                            <colspec colnum="1" colname="c1" colwidth="1*"/>
+                            <colspec colnum="2" colname="c2" colwidth="1*"/>
+                            <thead>
+                                <row>
+                                    <entry>Do's</entry>
+                                    <entry>Don'ts</entry>
+                                </row>
+                            </thead>
+                            <tbody>
+                                <row>
+                                    <entry>Shield your PIN.</entry>
+                                    <entry>Don't write down your PIN anywhere.</entry>
+                                </row>
+                                <row>
+                                    <entry>Inspect the ATM first.</entry>
+                                    <entry>Don't accept help from strangers.</entry>
+                                </row>
+                                <row>
+                                    <entry>Check your card and cash.</entry>
+                                    <entry>Don't leave receipts or cards behind.</entry>
+                                </row>
+                            </tbody>
+                        </tgroup>
+                    </table>
+                </info>
+            </step>
+        </steps>
+    </taskbody>
+</task>

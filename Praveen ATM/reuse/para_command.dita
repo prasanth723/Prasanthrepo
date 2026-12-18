@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Description:parametr command-->
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="ReusableComponent_dfj_h2x_4lc">
+    <title/>
+    <taskbody>
+        <steps>
+            <step id="step_vfj_h2x_4lc">
+                <cmd>Enter a <parmname>set</parmname> parameter.</cmd>
+            </step>
+        </steps>
+    </taskbody>
+</task>

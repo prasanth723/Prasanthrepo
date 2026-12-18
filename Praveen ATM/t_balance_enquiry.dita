@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="t_balance_enquiry">
+    <title>Balance Enquiry</title>
+    <shortdesc>The topic describes information about ATM balance enquiry.</shortdesc>
+    <taskbody>
+        <steps id="steps_r2t_kn4_llc">
+            <step conref="reuse/insertcard_step.dita#ReusableComponent_ajx_hbs_4lc/step_fjx_hbs_4lc">
+                <cmd/>
+            </step>
+            <step>
+                <cmd>Select <ph
+                        conref="reuse/language_step.dita#ReusableComponent_hpn_gds_4lc/ph_lpn_gds_4lc"
+                    />.</cmd>
+            </step>
+            <step>
+                <cmd>Select <ph
+                        conref="reuse/accounttype_step.dita#ReusableComponent_prh_5ds_4lc/ph_rrh_5ds_4lc"
+                    />.</cmd>
+            </step>
+            <step>
+                <cmd>Select <b>Balance Enquiry</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Enter PIN.</cmd>
+            </step>
+            <step>
+                <cmd>Select <b>Yes</b> to print receipt or <b>No</b> to continue.</cmd>
+            </step>
+            <step>
+                <cmd>Collect receipt if printed.</cmd>
+            </step>
+            <step>
+                <cmd>Collect card.</cmd>
+                <info>
+                    <note id="note_cns_jyf_mlc" type="attention">
+                        <p>Here are the key steps and facts about using an Automated Teller Machine
+                            (ATM) in India.</p>
+                    </note>
+                    <ol id="ol_khm_myf_mlc">
+                        <li>Card and PIN authentication.</li>
+                        <li>Core Banking Services.</li>
+                        <li>Cash Dispensing and Verification.</li>
+                        <li>Transaction limits.</li>
+                    </ol>
+                    <ul id="ul_klx_syf_mlc">
+                        <li>Available 24/7 .</li>
+                        <li>Cardless withdrawals.</li>
+                        <li>Transaction fees.</li>
+                        <li>Additional services.</li>
+                    </ul>
+                </info>
+            </step>
+        </steps>
+    </taskbody>
+</task>

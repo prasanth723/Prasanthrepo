@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="c_introduction">
+    <title>Introduction</title>
+    <shortdesc>This topic describes brief introduction aboutATM.</shortdesc>
+    <conbody>
+        <p>An Automated Teller Machine(ATM) is an electronic self-service banking device that lets
+            users manage money without a bank teller.</p>
+        <p>For information on how to check the account balance, see <xref
+                href="t_balance_enquiry.dita"/>.</p>
+        <p>For more information about ATM, refer <xref href="https://en.wikipedia.org/wiki/ATM"
+                format="html" scope="external">ATM Wiki</xref>. </p>
+        <note id="note_ewh_ym2_mlc" type="caution">Do not share ATM PIN with anyone.</note>
+        <fig id="fig_mwr_q42_4lc">
+            <title>Introduction</title>
+            <image href="Screenshot%202026-12-15%20003229.png" id="image_nwr_q42_4lc" scale="25"/>
+        </fig>
+    </conbody>
+</concept>
