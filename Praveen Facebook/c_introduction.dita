@@ -11,7 +11,8 @@
         <p>For more information about Facebook, refer <xref
                 href="https://en.wikipedia.org/wiki/Facebook" format="html" scope="external"
                 >Facebook Wiki</xref>.</p>
-        <note id="Danger" type="danger">Do not share your login information with anyone.</note>
+        <note id="Danger" type="danger" audience="Intermediates">Do not share your login information
+            with anyone.</note>
         <fig id="25">
             <title>installation</title>
             <image

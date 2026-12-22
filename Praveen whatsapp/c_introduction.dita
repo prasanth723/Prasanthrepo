@@ -11,8 +11,8 @@
         <p>For more information about WhatsApp, refer <xref
                 href="https://en.wikipedia.org/wiki/WhatsApp" format="html" scope="external"
                 >WhatsAPP Wiki</xref>.</p>
-        <note id="note_ir2_s5f_mlc" type="danger">Do not open messages or links from unknown
-            numbers.</note>
+        <note id="note_ir2_s5f_mlc" type="danger" props="prop3">Do not open messages or links from
+            unknown numbers.</note>
         <fig id="fig_d22_gq2_4lc">
             <title>Introduction</title>
             <image href="Screenshot%202026-12-15%20004100.png" id="image_e22_gq2_4lc" scale="15"/>
