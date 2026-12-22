@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="c_introduction">
+    <title>Introduction</title>
+    <shortdesc>This topic describes brief introduction about WhatsApp.</shortdesc>
+    <conbody>
+        <p>WhatsApp Messenger commonly known simply as WhattsApp, is an American social media,
+            instant messanging (IM) and Voice over IP (VoIP) service accessible via desktop and
+            mobile application.</p>
+        <p>For more information on how to install WhatsApp, see <xref href="t__installation.dita"
+            />.</p>
+        <p>For more information about WhatsApp, refer <xref
+                href="https://en.wikipedia.org/wiki/WhatsApp" format="html" scope="external"
+                >WhatsApp</xref>.</p>
+    </conbody>
+</concept>

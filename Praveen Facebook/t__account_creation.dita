@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="t_account_creation">
+    <title>Account Creation</title>
+    <shortdesc>This topic describes infornmation about Facebook account creation.</shortdesc>
+    <taskbody>
+        <steps>
+            <step>
+                <cmd>Open Facebook.</cmd>
+            </step>
+            <step>
+                <cmd>Tap <b>Create New Account</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Type first name, surname and tap<b> Next</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Type mobile number or tap <b>sign up with email address</b> to type email, and
+                    tap <b>Next</b>. </cmd>
+            </step>
+            <step>
+                <cmd>Type password and tap <b>Next</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Select date of birth and tap<b> Next</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Select gender and tap<b> Next</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Tap <b>Sign up</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Type confirmation code sent to mobile or tap <b>verification link</b> sent to
+                    email to activate profile.</cmd>
+            </step>
+            <step>
+                <cmd>Add a profile picture and other basic details.</cmd>
+            </step>
+            <step>
+                <cmd>Tap <b>Finish</b>.</cmd>
+            </step>
+        </steps>
+    </taskbody>
+</task>

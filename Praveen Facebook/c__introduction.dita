@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="c_introduction">
+    <title>Introduction</title>
+    <shortdesc>This topic describes brief introduction about Fcaebook.</shortdesc>
+    <conbody>
+        <p>Facebook is a social network service owned by Meta Platforms, launched on February
+            4,2004. Users can sign in or create an account on Facebook to connect with friends, join
+            groups, watch reels, and use features such as marketplace and Meta AI.</p>
+        <p>For information on how to install Facebook, see <xref href="t__installation.dita"/>.</p>
+        <p>For more information about Facebook, refer <xref
+                href="https://en.wikipedia.org/wiki/Facebook" format="html" scope="external"
+                >Facebook</xref>.</p>
+    </conbody>
+</concept>

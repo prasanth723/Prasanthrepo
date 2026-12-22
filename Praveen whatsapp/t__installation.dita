@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="t_installation">
+    <title>Installation</title>
+    <shortdesc>This topic describes information about WhatsApp installation.</shortdesc>
+    <taskbody>
+        <steps>
+            <step>
+                <cmd>Open Google Play Store.</cmd>
+            </step>
+            <step>
+                <cmd>Tap the search bar and type WhatsApp.</cmd>
+            </step>
+            <step>
+                <cmd>Select <b>WhatsApp Messenger</b>.</cmd>
+            </step>
+            <step>
+                <cmd>Tap <b>Install</b>.</cmd>
+            </step>
+        </steps>
+    </taskbody>
+</task>
