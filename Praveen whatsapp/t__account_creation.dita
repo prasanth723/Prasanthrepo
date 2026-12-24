@@ -15,12 +15,16 @@
                 <cmd>Select country from the drop down list.</cmd>
             </step>
             <step>
-                <cmd>Type mobile number and tap <b>Next or Done</b>.</cmd>
+                <cmd>Type mobile number and tap <b>Next </b>.</cmd>
             </step>
             <step>
                 <cmd>Type the 6-digit verification code sent to the mobile through SMS or tap
                         <b>Call me </b>or <b>Voice Call</b> from the pop-up menu to request a
                     verification call.</cmd>
+                <info>
+                    <note id="note_wpz_l1r_qlc" type="important">Use call me for normal call and
+                        voice call for WhatsApp call.</note>
+                </info>
             </step>
             <step>
                 <cmd>Type the profile name and optionally add a profile picture from gallery or
